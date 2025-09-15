@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>大学の勉強のイメージがつかない｜志望理由書.com</title>
+  <meta name="description" content="大学の勉強が想像できないときに知っておきたい、授業の種類・評価方法・時間割の組み方・学部ごとの学びの違い・体験的にイメージを掴むための手順を整理しました。" />
+  <link rel="icon" href="/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2557D6',
+            brandDark: '#1D46AB',
+            accent: '#0EA5E9',
+            text: '#1F2937',
+            muted: '#6B7280',
+            surface: '#F8FAFC',
+          },
+          boxShadow: { soft: '0 10px 20px rgba(2,6,23,.08)' },
+          fontFamily: { sans: ['Noto Sans JP','Inter','ui-sans-serif','system-ui'] },
+          maxWidth: { wrap: '1120px' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-text font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3" aria-label="志望理由書.com ホーム">
+        <div class="w-8 h-8 rounded-xl bg-brand/10 grid place-items-center"><span class="text-brand font-extrabold">志</span></div>
+        <span class="font-extrabold text-lg">志望理由書.com</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="/about" class="hover:text-brand">私たちについて</a>
+        <a href="/feature" class="hover:text-brand">強み</a>
+        <a href="/support" class="hover:text-brand">支援内容</a>
+        <a href="/trial" class="hover:text-brand">無料体験</a>
+        <a href="/pricing" class="hover:text-brand">料金</a>
+        <a href="/faq" class="hover:text-brand">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-12 md:py-16">
+      <nav class="text-xs text-muted">
+        <a href="/" class="hover:text-brand">トップ</a> / <a href="/articles" class="hover:text-brand">記事一覧</a> / 大学の勉強のイメージがつかない
+      </nav>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold">大学の勉強のイメージがつかない</h1>
+      <p class="mt-2 text-muted">高校と何が違う？どんな授業で評価はどう決まる？——「具体」が見えると、学部選びも志望理由も固まります。</p>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="mx-auto max-w-wrap px-5 py-12 space-y-12">
+
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">高校と大学の「学び」の違い</h2>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">① 時間割は自分で組む</h3>
+          <p class="mt-2 text-sm text-muted">必修＋選択科目を自分で登録（履修）。曜日・時限・教員を選ぶ自由度が高い反面、自己管理が重要になります。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">② 授業のタイプが豊富</h3>
+          <ul class="mt-2 text-sm text-slate-700 list-disc list-inside space-y-1">
+            <li>講義（Lecture）：知識インプット中心</li>
+            <li>演習（Seminar/Exercise）：少人数で議論・発表</li>
+            <li>実験・実習（Lab/Practicum）：手を動かして検証</li>
+            <li>PBL（課題解決型学習）：チームで課題に挑戦</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">③ 評価の決まり方</h3>
+          <p class="mt-2 text-sm text-muted">期末試験だけでなく、小テスト・レポート・プレゼン・出席が配点に入ることが多いです（科目ごとに異なる）。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">④ 目的志向の学び</h3>
+          <p class="mt-2 text-sm text-muted">「学び→経験→発信」の循環が重要。ゼミ・インターン・課外活動と授業を関連づけると理解が深まります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">学部で「何を学ぶか」のざっくり地図</h2>
+      <div class="mt-4 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">文系</h3>
+          <p class="mt-2 text-sm text-muted">経済・経営・法・社会・国際・教育・文学 など。理論＋ケース、調査、ディスカッション、レポートが中心。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">理工系</h3>
+          <p class="mt-2 text-sm text-muted">数学・物理・化学・情報・機械・電電・建築 など。講義＋演習＋実験。設計課題やプログラミング課題も。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">医療・生命・心理系</h3>
+          <p class="mt-2 text-sm text-muted">生物・薬・看護・医療技術・心理。基礎実験、臨地実習、統計や倫理まで含む「実践的」カリキュラム。</p>
+        </div>
+      </div>
+      <p class="mt-4 text-slate-700 text-sm">※ 大学・学部によって構成や比重は異なります。必ず最新のシラバスやカリキュラムで確認しましょう。</p>
+    </section>
+
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">1週間の過ごし方イメージ（例）</h2>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+          <thead class="bg-surface">
+            <tr>
+              <th class="px-3 py-2 text-left">時限</th>
+              <th class="px-3 py-2 text-left">月</th>
+              <th class="px-3 py-2 text-left">火</th>
+              <th class="px-3 py-2 text-left">水</th>
+              <th class="px-3 py-2 text-left">木</th>
+              <th class="px-3 py-2 text-left">金</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="px-3 py-2 font-medium">1限</td>
+              <td class="px-3 py-2">統計学A</td>
+              <td class="px-3 py-2">英語プレゼン</td>
+              <td class="px-3 py-2">—</td>
+              <td class="px-3 py-2">基礎化学</td>
+              <td class="px-3 py-2">—</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-3 py-2 font-medium">2限</td>
+              <td class="px-3 py-2">専門導入ゼミ</td>
+              <td class="px-3 py-2">—</td>
+              <td class="px-3 py-2">プログラミングI</td>
+              <td class="px-3 py-2">—</td>
+              <td class="px-3 py-2">ミクロ経済</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-3 py-2 font-medium">3限</td>
+              <td class="px-3 py-2">—</td>
+              <td class="px-3 py-2">データ実習</td>
+              <td class="px-3 py-2">—</td>
+              <td class="px-3 py-2">ゼミ準備</td>
+              <td class="px-3 py-2">キャリア科目</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-sm text-muted">授業のない時間は課題・自習・アルバイト・課外活動に。オンとオフの切り替えが鍵です。</p>
+    </section>
+
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">イメージを掴むための3ステップ</h2>
+      <div class="mt-4 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">STEP1：見る</h3>
+          <p class="mt-2 text-sm text-muted">カリキュラム表・シラバス・モデル時間割・卒業要件を確認。授業の配点や到達目標に注目。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">STEP2：試す</h3>
+          <p class="mt-2 text-sm text-muted">公開講義動画、オープンキャンパス、模擬講義、大学の公開講座（OCW）で「体験」してみる。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">STEP3：聞く・書く</h3>
+          <p class="mt-2 text-sm text-muted">在学生・卒業生の話を聞き、自分の言葉で「興味→授業→経験→将来」のつながりを短文でメモ。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-surface rounded-2xl p-6 shadow-soft">
+      <h2 class="text-xl md:text-2xl font-bold">チェックリスト（保存版）</h2>
+      <ul class="mt-3 list-disc list-inside text-slate-700 space-y-1">
+        <li>必修・選択・卒業要件の構造は理解した</li>
+        <li>面白そうな授業を3つ挙げられる</li>
+        <li>評価方法（試験/レポート/発表/出席）が把握できた</li>
+        <li>ゼミ・実習・インターンなど体験の場がイメージできる</li>
+        <li>「学び→将来」のつながりを自分の言葉で説明できる</li>
+      </ul>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="text-center">
+      <h2 class="text-xl md:text-2xl font-bold">無料体験で、自分の「大学の学び」を具体化しよう</h2>
+      <p class="mt-2 text-muted">志望理由書.comでは、あなたの興味と大学の学びを結びつけ、志望理由書・面接に繋がる筋の通ったストーリーを一緒に作ります。</p>
+      <a href="/#cta" class="mt-4 inline-block px-5 py-3 rounded-xl bg-brand text-white hover:bg-brandDark">無料体験に申し込む</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10 mt-16">
+    <div class="mx-auto max-w-wrap px-5 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold">志望理由書.com</div>
+        <p class="mt-2 text-muted">総合型選抜（AO・推薦）専門の志望理由書・面接対策サービス。</p>
+      </div>
+      <div class="text-muted">
+        <ul class="space-y-2">
+          <li><a href="/pricing" class="hover:text-brand">料金</a></li>
+          <li><a href="/faq" class="hover:text-brand">FAQ</a></li>
+          <li><a href="/privacy" class="hover:text-brand">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+      <div>
+        <form class="bg-surface rounded-xl p-4">
+          <label for="footer-email" class="block text-sm font-medium">最新情報をメールで受け取る</label>
+          <div class="mt-2 flex gap-2">
+            <input id="footer-email" type="email" class="w-full border border-slate-200 rounded-xl p-3 focus-ring" placeholder="you@example.com" />
+            <button class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">登録</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mx-auto max-w-wrap px-5 mt-8 text-xs text-muted">© <span id="year"></span> 志望理由書.com</div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

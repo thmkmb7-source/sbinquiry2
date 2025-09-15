@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>得意科目で受けられる学部を選ぶ｜志望理由書.com</title>
+  <meta name="description" content="自分の得意科目を活かして学部選びをする際のポイントと注意点を解説。総合型選抜・学校推薦入試に役立つ視点を紹介します。" />
+  <link rel="icon" href="/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2557D6',
+            brandDark: '#1D46AB',
+            accent: '#0EA5E9',
+            text: '#1F2937',
+            muted: '#6B7280',
+            surface: '#F8FAFC',
+          },
+          fontFamily: { sans: ['Noto Sans JP','Inter','ui-sans-serif','system-ui'] },
+          maxWidth: { wrap: '1120px' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-text font-sans">
+   <!-- Sticky Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3" aria-label="志望理由書.com ホーム">
+    
+        <div class="w-8 h-8 rounded-xl bg-brand/10 grid place-items-center"> <span class="text-brand font-extrabold">志</span> </div> <span class="font-extrabold text-lg">志望理由書.com</span> </a> <nav class="hidden md:flex items-center gap-6 text-sm"> <a href="#features" class="hover:text-brand">志望理由書.com.について</a> <a href="#proof" class="hover:text-brand">支援内容</a> <a href="#offer" class="hover:text-brand">無料体験</a><a href="#faq" class="hover:text-brand">FAQ</a> <a href="#cta" class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark transition-colors">無料体験</a> </nav> <a href="#cta" class="md:hidden px-3 py-2 rounded-xl bg-brand text-white text-sm">無料体験</a> </div>
+        
+      
+  </header>
+
+
+  <!-- Hero -->
+  <section class="relative bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-12 md:py-16">
+      <nav class="text-xs text-muted"><a href="/" class="hover:text-brand">トップ</a> / <a href="/articles">記事一覧</a> / 得意科目で受けられる学部を選ぶ</nav>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold">得意科目で受けられる学部を選ぶ</h1>
+      <p class="mt-2 text-muted">「まずは入れる大学に」という考え方で選んでしまう前に、得意科目をどう活かすかを考える。</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="mx-auto max-w-wrap px-5 py-12 space-y-12">
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">得意科目に頼る学部選びのメリット</h2>
+      <p class="mt-2 text-slate-700">自分の得意科目を活かして入試に臨むことは、合格可能性を高める点で合理的です。総合型選抜や推薦入試でも、高校での成績や得意科目の証明は大きな強みになります。</p>
+      <ul class="mt-4 list-disc list-inside text-slate-700 space-y-1">
+        <li>短期的な合格可能性を上げられる</li>
+        <li>推薦基準（評定平均や科目成績）をクリアしやすい</li>
+        <li>面接や課題で「得意科目」を具体的に語れる</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">落とし穴とリスク</h2>
+      <p class="mt-2 text-slate-700">一方で、「得意だから」という理由だけで学部を選ぶと、入学後にギャップを感じることがあります。特に、学部での学びが将来の目標や興味と結びつかない場合、モチベーションを失いやすいのが現実です。</p>
+      <ul class="mt-4 list-disc list-inside text-slate-700 space-y-1">
+        <li>学部の専門性が興味と合わず、授業が退屈に感じる</li>
+        <li>進路選択で「本当にやりたいこと」との乖離が生まれる</li>
+        <li>就職活動や大学院進学で不利になる可能性</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">どうすれば良いか？</h2>
+      <p class="mt-2 text-slate-700">得意科目を「入り口」にしつつ、大学で学ぶ内容・卒業後のキャリアまで見据えることが重要です。</p>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <div class="bg-white shadow-soft rounded-2xl p-6">
+          <h3 class="font-bold">① 得意科目 × 興味関心</h3>
+          <p class="mt-2 text-sm text-muted">「数学が得意」→工学・情報学・経済学など、自分の関心領域と掛け合わせる。</p>
+        </div>
+        <div class="bg-white shadow-soft rounded-2xl p-6">
+          <h3 class="font-bold">② 得意科目 × 将来像</h3>
+          <p class="mt-2 text-sm text-muted">「英語が得意」→国際関係学部や外国語学部を経て、将来のキャリアに直結させる。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-surface rounded-2xl p-6 shadow-soft">
+      <h2 class="text-xl md:text-2xl font-bold">まとめ</h2>
+      <p class="mt-2 text-slate-700">得意科目は学部選びの強力な手がかりになります。ただし、それだけに頼るのではなく、「興味関心」「将来像」と掛け合わせることで、後悔しない進路選択につながります。</p>
+    </section>
+
+    <section id="cta" class="text-center">
+      <h2 class="text-xl md:text-2xl font-bold">無料体験で、自分の進路を整理しよう</h2>
+      <p class="mt-2 text-muted">志望理由書.comでは、得意科目を活かしながら将来像に合う学部選びを一緒に考えます。</p>
+      <a href="/trial" class="mt-4 inline-block px-5 py-3 rounded-xl bg-brand text-white hover:bg-brandDark">無料体験に申し込む</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10 mt-16">
+    <div class="mx-auto max-w-wrap px-5 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold">志望理由書.com</div>
+        <p class="mt-2 text-muted">総合型選抜（AO・推薦）専門の志望理由書・面接対策サービス。</p>
+      </div>
+      <div class="text-muted">
+        <ul class="space-y-2">
+         
+          <li><a href="/faq" class="hover:text-brand">FAQ</a></li>
+          <li><a href="/privacy" class="hover:text-brand">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+      <div>
+        <form class="bg-surface rounded-xl p-4">
+          <label for="footer-email" class="block text-sm font-medium">最新情報をメールで受け取る</label>
+          <div class="mt-2 flex gap-2">
+            <input id="footer-email" type="email" class="w-full border border-slate-200 rounded-xl p-3 focus-ring" placeholder="you@example.com" />
+            <button class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">登録</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mx-auto max-w-wrap px-5 mt-8 text-xs text-muted">© <span id="year"></span> 志望理由書.com</div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

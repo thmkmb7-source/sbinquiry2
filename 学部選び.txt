@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>学部選びで迷ったときの考え方｜志望理由書.com</title>
+  <meta name="description" content="行きたい大学は決まっているけれど、学部選びで迷うときの考え方と整理の仕方を解説。総合型選抜・推薦入試で後悔しない進路選択のポイントを紹介します。" />
+  <link rel="icon" href="/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2557D6',
+            brandDark: '#1D46AB',
+            accent: '#0EA5E9',
+            text: '#1F2937',
+            muted: '#6B7280',
+            surface: '#F8FAFC',
+          },
+          fontFamily: { sans: ['Noto Sans JP','Inter','ui-sans-serif','system-ui'] },
+          maxWidth: { wrap: '1120px' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-text font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3" aria-label="志望理由書.com ホーム">
+        <div class="w-8 h-8 rounded-xl bg-brand/10 grid place-items-center"><span class="text-brand font-extrabold">志</span></div>
+        <span class="font-extrabold text-lg">志望理由書.com</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="/about" class="hover:text-brand">私たちについて</a>
+        <a href="/feature" class="hover:text-brand">強み</a>
+        <a href="/support" class="hover:text-brand">支援内容</a>
+        <a href="/trial" class="hover:text-brand">無料体験</a>
+        <a href="/pricing" class="hover:text-brand">料金</a>
+        <a href="/faq" class="hover:text-brand">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-12 md:py-16">
+      <nav class="text-xs text-muted"><a href="/" class="hover:text-brand">トップ</a> / <a href="/articles">記事一覧</a> / 学部選びで迷ったときの考え方</nav>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold">行きたい大学はあるけれど、学部選びで迷っている</h1>
+      <p class="mt-2 text-muted">大学の場所や校風は気に入っている。でも、どの学部を選べば良いのか分からないときの整理の仕方を解説します。</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="mx-auto max-w-wrap px-5 py-12 space-y-12">
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">なぜ学部選びに迷うのか？</h2>
+      <p class="mt-2 text-slate-700">
+        「この大学に行きたい」という気持ちがあっても、学部によって学ぶ内容は大きく異なります。
+        高校生の段階で将来の進路を完全に決めることは難しく、選択肢の幅が広いからこそ迷いが生まれます。
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">整理のステップ</h2>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">① 学びの内容から考える</h3>
+          <p class="mt-2 text-sm text-muted">シラバスやカリキュラムを確認して、自分が「面白そう」と思える授業が多い学部を探してみましょう。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">② 将来のキャリアから逆算する</h3>
+          <p class="mt-2 text-sm text-muted">卒業後の進路実績を確認し、自分の興味や理想のキャリアに近い学部を候補にすると絞りやすいです。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">③ 学際性や柔軟さに注目する</h3>
+          <p class="mt-2 text-sm text-muted">1つに絞り切れないときは、学際的に学べる学部や、2専攻・副専攻制度のある学部も選択肢になります。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <h3 class="font-bold">④ 入試方式の違いを把握する</h3>
+          <p class="mt-2 text-sm text-muted">同じ大学でも学部ごとに求められる入試課題が異なります。自分の得意科目や準備状況に合う学部を選ぶことも重要です。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-xl md:text-2xl font-bold">まとめ</h2>
+      <p class="mt-2 text-slate-700">
+        学部選びに迷うのは自然なことです。大切なのは「今の興味」「将来像」「大学で学べること」の3つを重ね合わせて整理すること。
+        このプロセスを通じて、自分にとって納得感のある選択ができるようになります。
+      </p>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="text-center">
+      <h2 class="text-xl md:text-2xl font-bold">無料体験で、一緒に進路を整理しよう</h2>
+      <p class="mt-2 text-muted">志望理由書.comでは、学部選びに迷っている高校生を対象に、進路の考え方から出願戦略までサポートします。</p>
+      <a href="/#cta" class="mt-4 inline-block px-5 py-3 rounded-xl bg-brand text-white hover:bg-brandDark">無料体験に申し込む</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10 mt-16">
+    <div class="mx-auto max-w-wrap px-5 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold">志望理由書.com</div>
+        <p class="mt-2 text-muted">総合型選抜（AO・推薦）専門の志望理由書・面接対策サービス。</p>
+      </div>
+      <div class="text-muted">
+        <ul class="space-y-2">
+          <li><a href="/pricing" class="hover:text-brand">料金</a></li>
+          <li><a href="/faq" class="hover:text-brand">FAQ</a></li>
+          <li><a href="/privacy" class="hover:text-brand">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+      <div>
+        <form class="bg-surface rounded-xl p-4">
+          <label for="footer-email" class="block text-sm font-medium">最新情報をメールで受け取る</label>
+          <div class="mt-2 flex gap-2">
+            <input id="footer-email" type="email" class="w-full border border-slate-200 rounded-xl p-3 focus-ring" placeholder="you@example.com" />
+            <button class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">登録</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mx-auto max-w-wrap px-5 mt-8 text-xs text-muted">© <span id="year"></span> 志望理由書.com</div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

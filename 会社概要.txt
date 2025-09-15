@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>志望理由書.comについて｜総合型選抜に強い志望理由書・面接対策</title>
+  <meta name="description" content="志望理由書.comの塾概要。総合型選抜（AO・推薦）に特化したカリキュラム、指導の流れ、特徴、講師体制、よくある質問をご紹介します。" />
+  <link rel="icon" href="/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2557D6',
+            brandDark: '#1D46AB',
+            accent: '#0EA5E9',
+            text: '#1F2937',
+            muted: '#6B7280',
+            surface: '#F8FAFC',
+            success: '#10B981',
+          },
+          boxShadow: { soft: '0 10px 20px rgba(2,6,23,.08)' },
+          fontFamily: { sans: ['Noto Sans JP','Inter','ui-sans-serif','system-ui'] },
+          maxWidth: { wrap: '1120px' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-text font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3" aria-label="志望理由書.com ホーム">
+        <div class="w-8 h-8 rounded-xl bg-brand/10 grid place-items-center"><span class="text-brand font-extrabold">志</span></div>
+        <span class="font-extrabold text-lg">志望理由書.com</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="/about" class="text-brand font-semibold">志望理由書.comについて</a>
+        <a href="/#features" class="hover:text-brand">支援内容</a>
+        <a href="/#faq" class="hover:text-brand">FAQ</a>
+        <a href="/#cta" class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark transition-colors">無料体験</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-12 md:py-16">
+      <nav class="text-xs text-muted"><a href="/" class="hover:text-brand">トップ</a> / 志望理由書.comについて</nav>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold">志望理由書.com について</h1>
+      <p class="mt-2 text-muted">総合型選抜に特化した <span class="font-semibold">テンプレ×プロ添削×面接再現</span> の一気通貫サポートで、合格に必要な「芯」をつくります。</p>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="mx-auto max-w-wrap px-5 py-12">
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="md:col-span-2 bg-white rounded-2xl shadow-soft p-6">
+        <h2 class="text-xl md:text-2xl font-bold">ミッション</h2>
+        <p class="mt-3 text-slate-700">「誰もが確信を持って大学学部を選べる世の中へ」。<br>自分を知り、大学を知り、目的意識をもって入試に臨めるように、作文や面接のテクニックだけでなく、<span class="font-semibold">志望の芯づくり</span>から伴走します。</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-soft p-6">
+        <h3 class="font-bold">対象</h3>
+        <ul class="mt-2 text-slate-700 text-sm space-y-1 list-disc list-inside">
+          <li>総合型選抜（AO）/ 学校推薦を検討</li>
+          <li>志望理由・小論文・面接を強化したい</li>
+          <li>学部選びや将来像を整理したい</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- What we do -->
+  <section class="bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-12">
+      <h2 class="text-xl md:text-2xl font-bold">提供しているサポート</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">志望校・学部選定</div>
+          <p class="mt-2 text-sm text-muted">興味・得意・将来像を棚卸しし、カリキュラム/入試方式/配点を踏まえて最適解を設計。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">志望理由書 / 事前課題</div>
+          <p class="mt-2 text-sm text-muted">テンプレ（型）で骨子を作成→プロが無制限で添削。大学ごとの評価軸に最適化。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">小論文対策</div>
+          <p class="mt-2 text-sm text-muted">頻出テーマの要約・論証・反駁まで段階演習。タイムアタックと口頭要約で実戦力を養成。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">面接 / 口頭試問</div>
+          <p class="mt-2 text-sm text-muted">本番想定の再現面接→録画フィードバック。深掘り質問への受け答えを型化。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">進捗管理</div>
+          <p class="mt-2 text-sm text-muted">週次面談でタスク化。出願スケジュールや必要書類も抜け漏れを防止。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">入学前フォロー</div>
+          <p class="mt-2 text-sm text-muted">入学後の学び・キャリア設計や、必要なら転学部の見立てもサポート。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section class="mx-auto max-w-wrap px-5 py-12">
+    <h2 class="text-xl md:text-2xl font-bold">指導の流れ</h2>
+    <div class="mt-6 grid md:grid-cols-6 gap-4 text-sm">
+      <div class="bg-white rounded-2xl shadow-soft p-4 md:col-span-1">
+        <div class="text-muted">STEP 1</div>
+        <div class="font-bold mt-1">無料相談</div>
+        <p class="mt-1 text-muted">課題とゴールを明確化</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-soft p-4 md:col-span-1">
+        <div class="text-muted">STEP 2</div>
+        <div class="font-bold mt-1">現状診断</div>
+        <p class="mt-1 text-muted">強み/経験の棚卸し</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-soft p-4 md:col-span-1">
+        <div class="text-muted">STEP 3</div>
+        <div class="font-bold mt-1">設計</div>
+        <p class="mt-1 text-muted">志望理由の骨子設計</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-soft p-4 md:col-span-1">
+        <div class="text-muted">STEP 4</div>
+        <div class="font-bold mt-1">添削</div>
+        <p class="mt-1 text-muted">無制限のプロ添削</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-soft p-4 md:col-span-1">
+        <div class="text-muted">STEP 5</div>
+        <div class="font-bold mt-1">面接特訓</div>
+        <p class="mt-1 text-muted">再現面接＆録画FB</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-soft p-4 md:col-span-1">
+        <div class="text-muted">STEP 6</div>
+        <div class="font-bold mt-1">出願支援</div>
+        <p class="mt-1 text-muted">提出/締切まで伴走</p>
+      </div>
+    </div>
+    <div class="mt-6">
+      <a href="/#cta" class="inline-block px-5 py-3 rounded-xl bg-brand text-white hover:bg-brandDark">無料体験を申し込む</a>
+    </div>
+  </section>
+
+  <!-- Strengths -->
+  <section class="bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-12">
+      <h2 class="text-xl md:text-2xl font-bold">選ばれる理由</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">① 受かる「型」から入る</div>
+          <p class="mt-2 text-sm text-muted">大学ごとの評価軸を踏まえたテンプレで、短期間でも骨子が整う。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">② 無制限の添削</div>
+          <p class="mt-2 text-sm text-muted">回数上限なし。推敲を重ね、説得力のある言葉に磨き上げます。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-6">
+          <div class="text-accent font-bold">③ 面接再現の精度</div>
+          <p class="mt-2 text-sm text-muted">深掘り想定問答を作り込み、録画フィードバックで改善点を可視化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instructors -->
+  <section class="mx-auto max-w-wrap px-5 py-12">
+    <h2 class="text-xl md:text-2xl font-bold">講師について</h2>
+    <div class="mt-6 grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl shadow-soft p-6 flex gap-4">
+        <div class="w-16 h-16 rounded-xl bg-brand/10 grid place-items-center font-extrabold text-brand">A</div>
+        <div>
+          <div class="font-bold">講師 A</div>
+          <p class="text-sm text-muted mt-1">総合型選抜の設計と文章表現が専門。過去の再現面接データを分析し、大学別の評価観点に沿った添削を実施。</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-soft p-6 flex gap-4">
+        <div class="w-16 h-16 rounded-xl bg-brand/10 grid place-items-center font-extrabold text-brand">B</div>
+        <div>
+          <div class="font-bold">講師 B</div>
+          <p class="text-sm text-muted mt-1">小論文とロジック構成を担当。要約・論証・反駁の型を、個別テーマに最適化して指導。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs link & CTA -->
+  <section class="bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-12 text-center">
+      <h2 class="text-xl md:text-2xl font-bold">まずは無料体験から</h2>
+      <p class="mt-2 text-muted">現状の課題と必要な対策を明確化します。3分で申し込み完了。</p>
+      <div class="mt-6 flex gap-3 justify-center">
+        <a href="/#cta" class="px-5 py-3 rounded-xl bg-brand text-white hover:bg-brandDark">無料体験に申し込む</a>
+        <a href="/#faq" class="px-5 py-3 rounded-xl border border-slate-300 hover:bg-slate-50">よくある質問を見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10">
+    <div class="mx-auto max-w-wrap px-5 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold">志望理由書.com</div>
+        <p class="mt-2 text-muted">総合型選抜（AO・推薦）専門の志望理由書・面接対策サービス。</p>
+      </div>
+      <div class="text-muted">
+        <ul class="space-y-2">
+          <li><a href="/#faq" class="hover:text-brand">FAQ</a></li>
+          <li><a href="/legal" class="hover:text-brand">特定商取引法に基づく表記</a></li>
+          <li><a href="/privacy" class="hover:text-brand">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+      <div>
+        <form class="bg-surface rounded-xl p-4">
+          <label for="footer-email" class="block text-sm font-medium">最新情報をメールで受け取る</label>
+          <div class="mt-2 flex gap-2">
+            <input id="footer-email" type="email" class="w-full border border-slate-200 rounded-xl p-3 focus-ring" placeholder="you@example.com" />
+            <button class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">登録</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mx-auto max-w-wrap px-5 mt-8 text-xs text-muted">© <span id="year"></span> 志望理由書.com</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

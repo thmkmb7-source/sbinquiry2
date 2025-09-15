@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>サイトマップ｜志望理由書.com</title>
+  <meta name="description" content="志望理由書.com のサイトマップです。サイト内の主要ページとセクションへのリンクを一覧で掲載しています。" />
+  <meta property="og:title" content="サイトマップ｜志望理由書.com" />
+  <meta property="og:description" content="志望理由書.com のサイトマップです。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2557D6', brandDark:'#1D46AB', accent:'#0EA5E9',
+            text:'#1F2937', muted:'#6B7280', surface:'#F8FAFC'
+          },
+          boxShadow:{soft:'0 10px 20px rgba(2,6,23,.08)'},
+          borderRadius:{xl2:'1rem'},
+          fontFamily:{sans:['Noto Sans JP','Inter','ui-sans-serif','system-ui']},
+          maxWidth:{wrap:'1120px'}
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{ --ring:#93c5fd; }
+    .focus-ring:focus{ outline:3px solid var(--ring); outline-offset:2px; }
+    .sitemap-list a{ text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+</head>
+<body class="bg-white text-text font-sans tracking-[0.01em]">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3" aria-label="志望理由書.com ホーム">
+        <div class="w-8 h-8 rounded-xl bg-brand/10 grid place-items-center">
+          <span class="text-brand font-extrabold">志</span>
+        </div>
+        <span class="font-extrabold text-lg">志望理由書.com</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="/#features" class="hover:text-brand">志望理由書.comについて</a>
+        <a href="/#offer" class="hover:text-brand">無料体験</a>
+        <a href="/#faq" class="hover:text-brand">FAQ</a>
+        <a href="/apply.html" class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark transition-colors">申し込む</a>
+      </nav>
+      <a href="/apply.html" class="md:hidden px-3 py-2 rounded-xl bg-brand text-white text-sm">申し込む</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-surface border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-10 md:py-14">
+      <nav class="text-xs text-muted" aria-label="breadcrumb">
+        <a href="/" class="hover:text-brand">ホーム</a> <span class="mx-1">/</span> サイトマップ
+      </nav>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold">サイトマップ</h1>
+      <p class="mt-2 text-sm text-muted">志望理由書.com のページ構成一覧です。</p>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="mx-auto max-w-wrap px-5 py-10 md:py-16">
+    <div class="grid gap-10 md:gap-12 sitemap-list text-sm leading-relaxed">
+      <!-- 基本ページ -->
+      <section>
+        <h2 class="text-lg md:text-xl font-bold mb-3">基本ページ</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><a href="/">トップページ</a></li>
+          <li><a href="/apply.html">無料体験に申し込む</a></li>
+          <li><a href="/sample.html">合格サンプルを見る</a></li>
+          <li><a href="/privacy.html">プライバシーポリシー</a></li>
+          <li><a href="/legal.html">特定商取引法に基づく表記</a></li>
+        </ul>
+      </section>
+
+      <!-- トップ内セクション（アンカー） -->
+      <section>
+        <h2 class="text-lg md:text-xl font-bold mb-3">トップページ内セクション</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><a href="/#features">こんなお悩みありませんか？</a></li>
+          <li><a href="/#offer">60秒で無料体験に申し込む</a></li>
+          <li><a href="/#faq">よくある質問（FAQ）</a></li>
+          <li><a href="/#cta">締めのCTA（申し込み導線）</a></li>
+          <li><a href="/#contact">お問い合わせフォーム</a></li>
+        </ul>
+      </section>
+
+      <!-- 学習フロー / サービス内容 -->
+      <section>
+        <h2 class="text-lg md:text-xl font-bold mb-3">学習フロー / サービス内容</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><a href="/flow/consulting">無料相談</a></li>
+          <li><a href="/flow/school-selection">志望校選定</a></li>
+          <li><a href="/flow/application-essay">志望理由書・事前課題指導</a></li>
+          <li><a href="/flow/interview-training">面接特訓</a></li>
+          <li><a href="/flow/success">入学前フォロー</a></li>
+        </ul>
+      </section>
+
+      <!-- 記事 / コラム -->
+      <section>
+        <h2 class="text-lg md:text-xl font-bold mb-3">記事 / コラム</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><a href="/articles/math-lover-arts-track">志望理由書・小論文、どこから手を付ける？</a></li>
+          <li><a href="/articles/choose-by-strong-subject">行きたい大学はあるけれど学部選びで迷う</a></li>
+          <li><a href="/articles/med-school-by-default">大学の勉強のイメージが付かない人へ</a></li>
+        </ul>
+      </section>
+
+      <!-- よくあるご質問 -->
+      <section>
+        <h2 class="text-lg md:text-xl font-bold mb-3">よくあるご質問</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><a href="/#faq">成績に自信がなくても大丈夫？</a></li>
+          <li><a href="/#faq">地方からでも受講できる？</a></li>
+          <li><a href="/#faq">料金や返金条件は？</a></li>
+        </ul>
+      </section>
+
+      <!-- お問い合わせ -->
+      <section>
+        <h2 class="text-lg md:text-xl font-bold mb-3">お問い合わせ</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><a href="/#contact">お問い合わせフォーム（無料体験・各種ご相談）</a></li>
+          <li><a href="mailto:thmkmb10@gmail.com">メールで問い合わせる</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- Back -->
+    <div class="mt-12">
+      <a href="/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-300 hover:border-slate-400 hover:shadow-soft transition">
+        <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path d="M9.707 14.707a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414l4-4A1 1 0 1110.707 6.293L8.414 8.586H16a1 1 0 110 2H8.414l2.293 2.293a1 1 0 010 1.414z"/></svg>
+        トップへ戻る
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10">
+    <div class="mx-auto max-w-wrap px-5 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold">志望理由書.com</div>
+        <p class="mt-2 text-muted">総合型選抜（AO・推薦）専門の志望理由書・面接対策サービス。</p>
+      </div>
+      <div class="text-muted">
+        <ul class="space-y-2">
+          <li><a href="/#faq" class="hover:text-brand">FAQ</a></li>
+          <li><a href="/privacy.html" class="hover:text-brand">プライバシーポリシー</a></li>
+          <li><a href="/legal.html" class="hover:text-brand">特定商取引法に基づく表記</a></li>
+          <li><a href="/sitemap.html" class="hover:text-brand">サイトマップ</a></li>
+        </ul>
+      </div>
+      <div>
+        <form class="bg-surface rounded-xl p-4">
+          <label for="footer-email" class="block text-sm font-medium">最新情報をメールで受け取る</label>
+          <div class="mt-2 flex gap-2">
+            <input id="footer-email" type="email" class="w-full border border-slate-200 rounded-xl p-3 focus-ring" placeholder="you@example.com" />
+            <button class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">登録</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mx-auto max-w-wrap px-5 mt-8 text-xs text-muted">© <span id="year"></span> 志望理由書.com</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

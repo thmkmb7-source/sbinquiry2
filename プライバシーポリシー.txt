@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>プライバシーポリシー｜志望理由書.com</title>
+  <meta name="description" content="志望理由書.com（以下、当サイト）のプライバシーポリシーです。個人情報の取り扱い、利用目的、第三者提供、開示・訂正・削除の手続き等について定めています。" />
+  <meta property="og:title" content="プライバシーポリシー｜志望理由書.com" />
+  <meta property="og:description" content="当サイトにおける個人情報の取り扱いについて" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2557D6',
+            brandDark: '#1D46AB',
+            accent: '#0EA5E9',
+            success: '#10B981',
+            warning: '#F59E0B',
+            danger: '#EF4444',
+            text: '#1F2937',
+            muted: '#6B7280',
+            surface: '#F8FAFC',
+          },
+          boxShadow: { soft: '0 10px 20px rgba(2,6,23,.08)' },
+          borderRadius: { xl2: '1rem' },
+          fontFamily: { sans: ['Noto Sans JP', 'Inter', 'ui-sans-serif', 'system-ui'] },
+          maxWidth: { wrap: '1120px' }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{ --bg:#ffffff; --text:#1f2937; --muted:#6b7280; --brand:#2557D6; --brandDark:#1D46AB; --accent:#0EA5E9; --surface:#F8FAFC; --ring:#93c5fd; }
+    .focus-ring:focus{ outline: 3px solid var(--ring); outline-offset: 2px; }
+  </style>
+</head>
+<body class="bg-white text-text font-sans tracking-[0.01em]">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3" aria-label="志望理由書.com ホーム">
+        <div class="w-8 h-8 rounded-xl bg-brand/10 grid place-items-center">
+          <span class="text-brand font-extrabold">志</span>
+        </div>
+        <span class="font-extrabold text-lg">志望理由書.com</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="/about" class="hover:text-brand">志望理由書.comについて</a>
+        <a href="/support" class="hover:text-brand">支援内容</a>
+        <a href="/trial" class="hover:text-brand">無料体験</a>
+        <a href="/pricing" class="hover:text-brand">料金</a>
+        <a href="/faq" class="hover:text-brand">FAQ</a>
+        <a href="/contact" class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark transition-colors">お問い合わせ</a>
+      </nav>
+      <a href="/trial" class="md:hidden px-3 py-2 rounded-xl bg-brand text-white text-sm">無料体験</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-10 md:py-14">
+      <nav class="text-xs text-muted"><a href="/" class="hover:text-brand">トップ</a> / プライバシーポリシー</nav>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold">プライバシーポリシー</h1>
+      <p class="mt-2 text-muted">志望理由書.com（以下、「当サイト」）は、個人情報の保護を重要な責務と考え、以下の方針に基づき適切に取り扱います。</p>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="mx-auto max-w-wrap px-5 py-10 space-y-10">
+    <!-- 目次 -->
+    <aside class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-lg font-bold">目次</h2>
+      <ul class="mt-3 space-y-2 text-sm text-muted list-disc list-inside">
+        <li><a href="#definition" class="hover:text-brand">1. 個人情報の定義</a></li>
+        <li><a href="#method" class="hover:text-brand">2. 取得方法</a></li>
+        <li><a href="#purpose" class="hover:text-brand">3. 利用目的</a></li>
+        <li><a href="#thirdparty" class="hover:text-brand">4. 第三者提供</a></li>
+        <li><a href="#outsourcing" class="hover:text-brand">5. 委託</a></li>
+        <li><a href="#analytics" class="hover:text-brand">6. アクセス解析・クッキー等</a></li>
+        <li><a href="#ads" class="hover:text-brand">7. 広告配信について</a></li>
+        <li><a href="#security" class="hover:text-brand">8. 安全管理措置</a></li>
+        <li><a href="#rights" class="hover:text-brand">9. 開示・訂正・削除等の請求</a></li>
+        <li><a href="#minor" class="hover:text-brand">10. 未成年の方の個人情報</a></li>
+        <li><a href="#law" class="hover:text-brand">11. 法令遵守と見直し</a></li>
+        <li><a href="#contact" class="hover:text-brand">12. お問い合わせ窓口</a></li>
+        <li><a href="#revision" class="hover:text-brand">13. 改定について</a></li>
+      </ul>
+    </aside>
+
+    <!-- 1 定義 -->
+    <section id="definition" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">1. 個人情報の定義</h2>
+      <p class="mt-2 text-slate-700">個人情報とは、氏名、メールアドレス、電話番号、生年月日、住所、その他特定の個人を識別できる情報、または他の情報と照合することで個人を識別できる情報をいいます。</p>
+    </section>
+
+    <!-- 2 取得方法 -->
+    <section id="method" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">2. 取得方法</h2>
+      <p class="mt-2 text-slate-700">当サイトは、問い合わせフォーム、体験申込フォーム、メール、アンケート等を通じて、利用者ご本人による入力・送信により個人情報を取得します。取得の際は、利用目的を明示し、適法かつ公正な手段で行います。</p>
+    </section>
+
+    <!-- 3 利用目的 -->
+    <section id="purpose" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">3. 利用目的</h2>
+      <ul class="mt-2 text-slate-700 list-disc list-inside space-y-1">
+        <li>無料体験・各種サービスの提供、日程調整、連絡</li>
+        <li>指導内容の提案、学習計画の作成、進捗管理</li>
+        <li>本人確認、料金の請求・入金確認、領収書等の発行</li>
+        <li>サービス改善のためのアンケート・アクセス解析</li>
+        <li>新サービス・キャンペーン等のご案内（配信停止可）</li>
+        <li>法令等に基づく対応</li>
+      </ul>
+    </section>
+
+    <!-- 4 第三者提供 -->
+    <section id="thirdparty" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">4. 第三者提供</h2>
+      <p class="mt-2 text-slate-700">当サイトは、次の場合を除き、あらかじめご本人の同意なく個人情報を第三者に提供しません。</p>
+      <ul class="mt-2 text-slate-700 list-disc list-inside space-y-1">
+        <li>法令に基づく場合</li>
+        <li>人の生命・身体または財産の保護のために必要で、同意取得が困難な場合</li>
+        <li>公衆衛生の向上・児童の健全育成の推進のため特に必要で、同意取得が困難な場合</li>
+        <li>国の機関等への協力が必要な場合</li>
+      </ul>
+    </section>
+
+    <!-- 5 委託 -->
+    <section id="outsourcing" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">5. 委託</h2>
+      <p class="mt-2 text-slate-700">業務の一部を外部に委託する場合、委託先の選定基準を定め、契約や適切な監督を通じて個人情報を安全に取り扱うよう管理します。</p>
+    </section>
+
+    <!-- 6 アクセス解析 -->
+    <section id="analytics" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">6. アクセス解析・クッキー（Cookie）等</h2>
+      <p class="mt-2 text-slate-700">当サイトは、利便性向上や利用状況の把握のため、クッキーや類似技術を使用する場合があります。ブラウザ設定でクッキーの受け入れ可否を選択できますが、無効化すると一部機能が利用できない場合があります。</p>
+    </section>
+
+    <!-- 7 広告 -->
+    <section id="ads" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">7. 広告配信について</h2>
+      <p class="mt-2 text-slate-700">将来的に外部の広告サービスを利用する場合、クッキー等によりユーザーの興味に応じた広告が表示されることがあります。その際は、各広告事業者のプライバシーポリシーおよびオプトアウト手続きを参照してください。</p>
+    </section>
+
+    <!-- 8 安全管理 -->
+    <section id="security" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">8. 安全管理措置</h2>
+      <p class="mt-2 text-slate-700">当サイトは、個人情報の漏えい、滅失、毀損の防止その他の安全管理が図られるよう、必要かつ適切な措置を講じます。万一の事故発生時には、速やかに是正措置を行います。</p>
+    </section>
+
+    <!-- 9 権利 -->
+    <section id="rights" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">9. 開示・訂正・削除・利用停止等の請求</h2>
+      <p class="mt-2 text-slate-700">ご本人から、当サイトが保有する個人情報の開示、訂正、追加、削除、利用停止等の請求があった場合、法令に従い適切に対応します。下記「お問い合わせ窓口」までご連絡ください。本人確認のための情報提示をお願いする場合があります。</p>
+    </section>
+
+    <!-- 10 未成年 -->
+    <section id="minor" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">10. 未成年の方の個人情報</h2>
+      <p class="mt-2 text-slate-700">未成年の方が当サイトのサービスを利用される場合、保護者の方の同意を得たうえで必要な個人情報をご提供ください。</p>
+    </section>
+
+    <!-- 11 法令遵守 -->
+    <section id="law" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">11. 法令遵守と継続的見直し</h2>
+      <p class="mt-2 text-slate-700">当サイトは、個人情報の取扱いに関して適用される日本の法令、ガイドラインを遵守するとともに、本ポリシーの内容を適宜見直し、その改善に努めます。</p>
+    </section>
+
+    <!-- 12 お問い合わせ -->
+    <section id="contact" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">12. お問い合わせ窓口</h2>
+      <div class="mt-2 text-slate-700 space-y-1">
+        <p>事業者名：志望理由書.com（個人事業）</p>
+        <p>運営責任者：<span class="text-muted">（記入してください）</span></p>
+        <p>住所：<span class="text-muted">（記入してください／公開を避ける場合は「ご請求いただければ遅滞なく開示」と記載可）</span></p>
+        <p>電話番号：<span class="text-muted">（記入してください／ご請求時に開示可）</span></p>
+        <p>メール：<a href="mailto:thmkmb10@gmail.com" class="text-brand underline">thmkmb10@gmail.com</a></p>
+        <p class="text-sm text-muted">※事業者情報の詳細は<a href="/commerce" class="text-brand underline">「特定商取引法に基づく表記」</a>もご参照ください。</p>
+      </div>
+    </section>
+
+    <!-- 13 改定 -->
+    <section id="revision" class="bg-white rounded-2xl shadow-soft p-6">
+      <h2 class="text-xl md:text-2xl font-bold">13. 改定について</h2>
+      <p class="mt-2 text-slate-700">本ポリシーの内容は、法令の改正やサービス内容の変更等に応じて、予告なく改定する場合があります。重要な変更がある場合は、当サイト上で告知します。</p>
+      <p class="mt-2 text-sm text-muted">制定：<span id="pp-enacted">2025-09-15</span>／最終改定：<span id="pp-updated">2025-09-15</span></p>
+    </section>
+
+   
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10">
+    <div class="mx-auto max-w-wrap px-5 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold">志望理由書.com</div>
+        <p class="mt-2 text-muted">総合型選抜（AO・推薦）専門の志望理由書・面接対策サービス。</p>
+      </div>
+      <div class="text-muted">
+        <ul class="space-y-2">
+        
+          <li><a href="/faq" class="hover:text-brand">FAQ</a></li>
+          <li><a href="/commerce" class="hover:text-brand">特定商取引法に基づく表記</a></li>
+          <li><a href="/privacy" class="hover:text-brand">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+      <div>
+        <form class="bg-surface rounded-xl p-4">
+          <label for="footer-email" class="block text-sm font-medium">最新情報をメールで受け取る</label>
+          <div class="mt-2 flex gap-2">
+            <input id="footer-email" type="email" class="w-full border border-slate-200 rounded-xl p-3 focus-ring" placeholder="you@example.com" />
+            <button class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">登録</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mx-auto max-w-wrap px-5 mt-8 text-xs text-muted">© <span id="year"></span> 志望理由書.com</div>
+  </footer>
+
+  <!-- Sticky bottom bar (mobile) -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur border-t border-slate-200 p-3">
+    <div class="mx-auto max-w-wrap flex items-center justify-between gap-3">
+      <div class="text-sm">
+        <div class="font-bold">無料体験 受付中</div>
+        <div class="text-muted">残り <span id="slots">20</span> 名</div>
+      </div>
+      <a href="/trial" class="px-4 py-2 rounded-xl bg-brand text-white">申し込む</a>
+    </div>
+  </div>
+
+  <script>
+    // 年表示
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // 見出し日付（必要に応じて自動更新を外してください）
+    const today = new Date().toISOString().slice(0,10);
+    document.getElementById('pp-enacted').textContent = document.getElementById('pp-enacted').textContent || today;
+    document.getElementById('pp-updated').textContent = today;
+
+    // ダミー残席カウント
+    (function slots(){
+      const el = document.getElementById('slots');
+      if(!el) return;
+      let base = 20;
+      setInterval(()=>{ if(base>3){ base--; el.textContent = base; } }, 15000);
+    })();
+  </script>
+</body>
+</html>

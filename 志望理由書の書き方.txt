@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>志望理由書・小論文はどこから始める？｜最短で型に乗せる5ステップ｜志望理由書.com</title>
+  <meta name="description" content="志望理由書・小論文の始め方がわからない方向けに、最短で仕上げる5ステップ（自己棚卸し→大学リサーチ→骨子→ドラフト→推敲）と、今すぐ使えるテンプレ・チェックリスト・NG例を公開。" />
+  <meta property="og:title" content="志望理由書・小論文はどこから始める？｜最短で型に乗せる5ステップ" />
+  <meta property="og:description" content="自己棚卸し→大学リサーチ→骨子→ドラフト→推敲。今すぐ使えるテンプレ・チェックリスト・NG例つき。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand:'#2557D6', brandDark:'#1D46AB', accent:'#0EA5E9',
+            success:'#10B981', warning:'#F59E0B', danger:'#EF4444',
+            text:'#1F2937', muted:'#6B7280', surface:'#F8FAFC',
+          },
+          boxShadow:{ soft:'0 10px 20px rgba(2,6,23,.08)'},
+          borderRadius:{ xl2:'1rem'},
+          fontFamily:{ sans:['Noto Sans JP','Inter','ui-sans-serif','system-ui']},
+          maxWidth:{ wrap:'1120px'}
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{ --ring:#93c5fd; }
+    .focus-ring:focus{ outline:3px solid var(--ring); outline-offset:2px; }
+    .prose :where(h2,h3){ scroll-margin-top: 96px; }
+    .toc a{ text-underline-offset: 3px; }
+    .kakomi{ border-left:4px solid #2557D6; background:#F8FAFC; }
+    .badge{ font-size:11px; }
+    .code-like{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;}
+  </style>
+
+  <!-- Article JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Article",
+    "headline":"志望理由書・小論文はどこから始める？最短で型に乗せる5ステップ",
+    "author":{"@type":"Organization","name":"志望理由書.com"},
+    "publisher":{"@type":"Organization","name":"志望理由書.com"},
+    "datePublished":"2025-09-15",
+    "dateModified":"2025-09-15",
+    "image":"/og-image.jpg",
+    "mainEntityOfPage":{"@type":"WebPage","@id":"https://your-domain.example/articles/math-lover-arts-track.html"}
+  }
+  </script>
+</head>
+<body class="bg-white text-text font-sans tracking-[0.01em]">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3" aria-label="志望理由書.com ホーム">
+        <div class="w-8 h-8 rounded-xl bg-brand/10 grid place-items-center">
+          <span class="text-brand font-extrabold">志</span>
+        </div>
+        <span class="font-extrabold text-lg">志望理由書.com</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="/#features" class="hover:text-brand">志望理由書.comについて</a>
+        <a href="/#offer" class="hover:text-brand">無料体験</a>
+        <a href="/#faq" class="hover:text-brand">FAQ</a>
+        <a href="/apply.html" class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark transition-colors">申し込む</a>
+      </nav>
+      <a href="/apply.html" class="md:hidden px-3 py-2 rounded-xl bg-brand text-white text-sm">申し込む</a>
+    </div>
+  </header>
+
+  <!-- Hero / Breadcrumb -->
+  <section class="bg-surface border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-8 md:py-12">
+      <nav class="text-xs text-muted" aria-label="breadcrumb">
+        <a href="/" class="hover:text-brand">ホーム</a> <span class="mx-1">/</span>
+        <a href="/#results" class="hover:text-brand">コラム</a> <span class="mx-1">/</span>
+        志望理由書・小論文の始め方
+      </nav>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold leading-tight">
+        志望理由書・小論文はどこから始める？<br class="hidden md:block">最短で「型」に乗せる5ステップ
+      </h1>
+      <p class="mt-2 text-sm text-muted">所要時間の目安：最短3日で初稿・1週間で完成形に到達</p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <span class="badge px-2 py-1 rounded-full bg-brand/10 text-brand">総合型選抜</span>
+        <span class="badge px-2 py-1 rounded-full bg-accent/10 text-accent">志望理由書</span>
+        <span class="badge px-2 py-1 rounded-full bg-success/10 text-success">小論文</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Body -->
+  <main class="mx-auto max-w-wrap px-5 py-10 md:py-16 grid md:grid-cols-[1fr_300px] gap-10">
+    <!-- Article -->
+    <article class="prose prose-slate max-w-none">
+      <!-- TOC -->
+      <div class="kakomi p-4 rounded-xl">
+        <div class="text-sm text-muted">目次</div>
+        <ul class="mt-2 toc">
+          <li><a href="#step1">STEP1 自己棚卸し（3ブロック）</a></li>
+          <li><a href="#step2">STEP2 大学・学部リサーチ（3軸）</a></li>
+          <li><a href="#step3">STEP3 骨子づくり（600〜800字フォーマット）</a></li>
+          <li><a href="#step4">STEP4 ドラフト作成（テンプレ配布）</a></li>
+          <li><a href="#step5">STEP5 推敲チェックリスト（減点回避）</a></li>
+          <li><a href="#qa">よくあるNGと対処</a></li>
+          <li><a href="#plan">3日/7日仕上げプラン</a></li>
+        </ul>
+      </div>
+
+      <h2 id="step1">STEP1 自己棚卸し（3ブロック）</h2>
+      <p>まずは経験を「事実」「学び」「変化」の3ブロックで書き出します。一次情報を短文でOK、量を優先します。</p>
+      <pre class="p-4 rounded-lg bg-slate-50 border text-sm code-like overflow-x-auto"><code>【事実】例：文化祭で広報責任者としてSNS企画を運用
+【学び】例：仮説→検証→改善の流れが成果につながる
+【変化】例：数字で語る重要性に気づき、行動指針になった</code></pre>
+      <p class="text-muted text-sm">ヒント：最低でも5事例×3ブロック＝15行を目安に。活動の大小は問いません。</p>
+
+      <h2 id="step2">STEP2 大学・学部リサーチ（3軸）</h2>
+      <p>大学リサーチは「学びの中身」「環境・機会」「出口（進路）」の3軸で揃えましょう。公式HPの<strong>教育理念／取得可能な資格／カリキュラム図／シラバス</strong>を一次情報として確認します。</p>
+      <ul>
+        <li><strong>学びの中身：</strong>授業テーマ、演習・実験、小論文重視学部の過去課題</li>
+        <li><strong>環境・機会：</strong>ゼミ、留学、産学連携、学内公募型プロジェクト</li>
+        <li><strong>出口：</strong>卒業後の進路、就職実績、在校生・卒業生の事例</li>
+      </ul>
+
+      <h2 id="step3">STEP3 骨子づくり（600〜800字フォーマット）</h2>
+      <p>以下の4段構成で「論の流れ」を先に固めます（字数や見出しは志望先の要件に合わせて調整）。</p>
+      <ol>
+        <li><strong>動機：</strong>何に惹かれ、なぜ今その学びが必要か（背景と問題意識）</li>
+        <li><strong>適性：</strong>自己棚卸しの事実→学び→変化を1〜2事例で端的に</li>
+        <li><strong>合致：</strong>大学の3軸（中身/環境/出口）と自分のゴールの接点</li>
+        <li><strong>展望：</strong>入学後の計画と卒業後のビジョン（数値や固有名詞で具体化）</li>
+      </ol>
+
+      <h2 id="step4">STEP4 ドラフト作成（テンプレ）</h2>
+      <p>そのまま書き出せるテンプレを配布します。<span class="text-muted">(括弧内を差し替え)</span></p>
+      <pre class="p-4 rounded-lg bg-slate-50 border text-sm code-like overflow-x-auto"><code>【志望動機】 
+私は（関心領域）における（課題/テーマ）に向き合うため、貴学（学部/学科）で（学びたい内容）を体系的に修得したいと考えています。背景には、高校での（経験）を通じ、（気づき/問題意識）を得たことがあります。
+
+【適性・強み】 
+（活動の事実）。その過程で（学び）を得て、以後（行動の変化）を実践してきました。これにより（成果/定量）を出し、（役割/責任）として（具体）ができるようになりました。
+
+【大学との合致】 
+貴学では（科目/演習/ゼミ）や（プログラム/制度）、（進路/卒業要件）などが整っており、私の（目標）と合致します。特に（固有名詞の講義/ゼミ名）で（やりたいこと）に取り組みたいです。
+
+【入学後の計画・将来展望】 
+1年次に（基礎/資格/語学）を固め、2〜3年次に（ゼミ/留学/プロジェクト）で（実践）。4年次に（卒論テーマ）に取り組み、卒業後は（キャリア）。そのためにも（具体的な行動）を実行します。</code></pre>
+
+      <h2 id="step5">STEP5 推敲チェックリスト（減点回避）</h2>
+      <ul>
+        <li>主語と述語がねじれていないか（1文は40字前後を目安）</li>
+        <li>固有名詞・数字があるか（「がんばる」はNG、「TOEIC〇点」「〜ゼミ」など具体化）</li>
+        <li>大学の<strong>教育理念</strong>と自分の動機がリンクしているか</li>
+        <li>結論が冒頭にあるか（PREP：結論→理由→具体→結論）</li>
+        <li>コピペ表現がないか（「貴学の温かな校風に〜」は抽象的で要注意）</li>
+      </ul>
+
+      <h2 id="qa">よくあるNGと対処</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="p-4 rounded-xl bg-white shadow-soft border">
+          <h3 class="font-bold">NG：活動羅列で「その後」がない</h3>
+          <p class="text-sm">事実→学び→変化 の3点セットに直す。成果や価値観の更新を1行入れる。</p>
+        </div>
+        <div class="p-4 rounded-xl bg-white shadow-soft border">
+          <h3 class="font-bold">NG：大学名だけ差し替え</h3>
+          <p class="text-sm">各大学の<strong>固有プログラム</strong>と接点を1つは明示（ゼミ・科目・制度名）。</p>
+        </div>
+      </div>
+
+      <h2 id="plan">3日/7日仕上げプラン</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm border border-slate-200">
+          <thead class="bg-slate-50">
+            <tr>
+              <th class="p-2 text-left">日数</th>
+              <th class="p-2 text-left">やること</th>
+              <th class="p-2 text-left">成果物</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="p-2">Day1</td>
+              <td class="p-2">自己棚卸し15行＋大学3軸リサーチ</td>
+              <td class="p-2">棚卸しメモ／大学情報メモ</td>
+            </tr>
+            <tr class="border-t">
+              <td class="p-2">Day2</td>
+              <td class="p-2">骨子→600〜800字テンプレで初稿</td>
+              <td class="p-2">初稿v1</td>
+            </tr>
+            <tr class="border-t">
+              <td class="p-2">Day3</td>
+              <td class="p-2">推敲チェック→固有名詞と数値補強</td>
+              <td class="p-2">提出候補v2</td>
+            </tr>
+            <tr class="border-t">
+              <td class="p-2">Day4-7</td>
+              <td class="p-2">面接想定問答作成／小論文過去問1年分演習</td>
+              <td class="p-2">最終版v3＋面接想定QA</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- CTA inline -->
+      <div class="mt-8 p-6 rounded-2xl bg-gradient-to-r from-brand to-brandDark text-white shadow-soft">
+        <h3 class="text-lg md:text-xl font-extrabold">テンプレだけで不安？ プロが骨子から同席します</h3>
+        <p class="mt-1 text-white/90">初回60分で「棚卸し→骨子」まで同時進行。仕上げの推敲まで最短で到達。</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <a href="/apply.html" class="px-4 py-2 rounded-xl bg-white text-brand font-semibold">無料体験を予約</a>
+          <a href="/sample.html" class="px-4 py-2 rounded-xl border border-white/70 text-white/90">合格サンプルを見る</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Sidebar -->
+    <aside class="space-y-6">
+      <div class="p-5 rounded-2xl bg-white shadow-soft border">
+        <h3 class="font-bold">この記事のゴール</h3>
+        <p class="text-sm text-muted">「何から書く？」を脱して、3日で初稿・7日で提出レベルまで到達。</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow-soft border">
+        <h3 class="font-bold">関連コンテンツ</h3>
+        <ul class="mt-2 space-y-2 text-sm">
+          <li><a class="text-brand underline" href="/articles/choose-by-strong-subject">学部選びで迷うときの手順</a></li>
+          <li><a class="text-brand underline" href="/articles/med-school-by-default">大学の学びのイメージが付かないとき</a></li>
+          <li><a class="text-brand underline" href="/#faq">よくある質問（FAQ）</a></li>
+        </ul>
+      </div>
+      <div class="p-5 rounded-2xl bg-surface border">
+        <h3 class="font-bold">ミニチェック</h3>
+        <ul class="mt-2 list-disc pl-5 text-sm">
+          <li>冒頭に結論（志望動機の要約）がある</li>
+          <li>事実→学び→変化 で1事例は具体</li>
+          <li>大学の固有名詞を1つ以上入れた</li>
+          <li>1文40字前後／冗長表現の削減</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10">
+    <div class="mx-auto max-w-wrap px-5 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold">志望理由書.com</div>
+        <p class="mt-2 text-muted">総合型選抜（AO・推薦）専門の志望理由書・面接対策サービス。</p>
+      </div>
+      <div class="text-muted">
+        <ul class="space-y-2">
+          <li><a href="/#features" class="hover:text-brand">志望理由書.comについて</a></li>
+          <li><a href="/privacy.html" class="hover:text-brand">プライバシーポリシー</a></li>
+          <li><a href="/legal.html" class="hover:text-brand">特定商取引法に基づく表記</a></li>
+          <li><a href="/sitemap.html" class="hover:text-brand">サイトマップ</a></li>
+        </ul>
+      </div>
+      <div>
+        <form class="bg-surface rounded-xl p-4">
+          <label for="footer-email" class="block text-sm font-medium">最新情報をメールで受け取る</label>
+          <div class="mt-2 flex gap-2">
+            <input id="footer-email" type="email" class="w-full border border-slate-200 rounded-xl p-3 focus-ring" placeholder="you@example.com" />
+            <button class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">登録</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mx-auto max-w-wrap px-5 mt-8 text-xs text-muted">© <span id="year"></span> 志望理由書.com</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

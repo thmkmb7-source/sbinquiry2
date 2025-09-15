@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>特定商取引法に基づく表記｜志望理由書.com</title>
+  <meta name="description" content="志望理由書.com の特定商取引法に基づく表記。販売事業者、所在地、連絡先、価格、支払い方法、返品・解約等の法定情報を掲載。" />
+  <link rel="icon" href="/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand:'#2557D6', brandDark:'#1D46AB', accent:'#0EA5E9',
+            text:'#1F2937', muted:'#6B7280', surface:'#F8FAFC'
+          },
+          boxShadow:{ soft:'0 10px 20px rgba(2,6,23,.08)'},
+          fontFamily:{ sans:['Noto Sans JP','Inter','ui-sans-serif','system-ui'] },
+          maxWidth:{ wrap:'1120px' }
+        }
+      }
+    }
+  </script>
+  <style>
+    .focus-ring:focus{ outline:3px solid #93c5fd; outline-offset:2px; }
+    table.legal { width:100%; border-collapse:separate; border-spacing:0; }
+    table.legal th, table.legal td { padding:14px 16px; vertical-align:top; }
+    table.legal th { width:32%; background:#f8fafc; font-weight:700; }
+    table.legal tr:not(:last-child) th,
+    table.legal tr:not(:last-child) td { border-bottom:1px solid #e5e7eb; }
+  </style>
+</head>
+<body class="bg-white text-text font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-wrap px-5 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3" aria-label="志望理由書.com ホーム">
+        <div class="w-8 h-8 rounded-xl bg-brand/10 grid place-items-center"><span class="text-brand font-extrabold">志</span></div>
+        <span class="font-extrabold text-lg">志望理由書.com</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="/about" class="hover:text-brand">志望理由書.comについて</a>
+        <a href="/support" class="hover:text-brand">支援内容</a>
+        <a href="/#faq" class="hover:text-brand">FAQ</a>
+        <a href="/#cta" class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">無料体験</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-surface">
+    <div class="mx-auto max-w-wrap px-5 py-10 md:py-14">
+      <nav class="text-xs text-muted"><a href="/" class="hover:text-brand">トップ</a> / 特定商取引法に基づく表記</nav>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold">特定商取引法に基づく表記</h1>
+      <p class="mt-2 text-muted">オンライン役務提供に関する法定表記を以下に明示します。</p>
+    </div>
+  </section>
+
+  <!-- Legal Table -->
+  <main class="mx-auto max-w-wrap px-5 py-10">
+    <section class="bg-white rounded-2xl shadow-soft p-6">
+      <table class="legal text-sm">
+        <tbody>
+          <tr>
+            <th>販売事業者</th>
+            <td>志望理由書.com（屋号）<!-- 会社名・屋号を正式表記に差し替え --></td>
+          </tr>
+          <tr>
+            <th>運営統括責任者</th>
+            <td>藤山航<!-- 実名に差し替え --></td>
+          </tr>
+          <tr>
+            <th>所在地</th>
+            <td>〒693-0029 島根県出雲市築山新町2-32-105<!-- 実住所に差し替え --></td>
+          </tr>
+          <tr>
+            <th>電話番号</th>
+            <td>090-9672-0000（受付時間 平日10:00〜18:00）<br><span class="text-muted text-xs">※円滑な対応のため、原則メールでのご連絡をお願いしております。</span></td>
+          </tr>
+          <tr>
+            <th>メールアドレス</th>
+            <td><a href="mailto:thmkmb10@gmail.com" class="text-brand underline">thmkmb10@gmail.com</a></td>
+          </tr>
+          <tr>
+            <th>販売URL</th>
+            <td><a href="https://あなたのドメイン/" class="text-brand underline">https://あなたのドメイン/</a><!-- 公式URLに差し替え --></td>
+          </tr>
+          <tr>
+            <th>販売価格</th>
+            <td>各サービスページ・申込ページに税込価格を表示（<a href="/pricing" class="text-brand underline">料金ページ</a>参照）。</td>
+          </tr>
+          <tr>
+            <th>商品代金以外の必要料金</th>
+            <td>銀行振込手数料、通信費（インターネット接続料金等）はお客様負担。</td>
+          </tr>
+          <tr>
+            <th>お支払い方法</th>
+            <td>クレジットカード / 銀行振込（前払い）</td>
+          </tr>
+          <tr>
+            <th>お支払い時期</th>
+            <td>お申込み時にご案内。原則、役務提供開始前にお支払い。</td>
+          </tr>
+          <tr>
+            <th>役務の提供時期</th>
+            <td>決済確認後、日程調整のうえ順次提供開始。</td>
+          </tr>
+          <tr>
+            <th>申込の有効期限</th>
+            <td>ご案内から<span class="font-medium">7日</span>以内にお支払いが確認できない場合、キャンセル扱いとなる場合があります。<!-- 運用に合わせて日数を設定 --></td>
+          </tr>
+          <tr>
+            <th>返品・キャンセル</th>
+            <td>役務・デジタル教材の性質上、提供開始後の返品・返金は原則不可。提供開始前のキャンセルは規定に基づき対応（<a href="/pricing#refund" class="text-brand underline">返金条件</a>参照）。</td>
+          </tr>
+          <tr>
+            <th>中途解約</th>
+            <td>月額プラン：当月末までの解約申請で翌月以降の課金停止。日割返金は不可。</td>
+          </tr>
+          <tr>
+            <th>表現および<br class="hidden md:block">再現性に関する注意</th>
+            <td>本サイトに示された表現や成果には個人差があり、必ずしも効果を保証するものではありません。</td>
+          </tr>
+          <tr>
+            <th>動作環境</th>
+            <td>オンライン面談：安定した通信環境、カメラ/マイク付き端末、最新ブラウザを推奨。</td>
+          </tr>
+          <tr>
+            <th>個人情報の取り扱い</th>
+            <td>当社の<a href="/privacy" class="text-brand underline">プライバシーポリシー</a>に基づき適切に管理します。</td>
+          </tr>
+          <tr>
+            <th>特記事項</th>
+            <td>未成年の方は保護者の同意を得た上でお申込みください。</td>
+          </tr>
+        </tbody>
+      </table>
+     
+    </section>
+
+    <!-- CTA -->
+    <section class="text-center mt-10">
+      <a href="/#cta" class="inline-block px-5 py-3 rounded-xl bg-brand text-white hover:bg-brandDark">無料体験に申し込む</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10 mt-16">
+    <div class="mx-auto max-w-wrap px-5 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold">志望理由書.com</div>
+        <p class="mt-2 text-muted">総合型選抜（AO・推薦）専門の志望理由書・面接対策サービス。</p>
+      </div>
+      <div class="text-muted">
+        <ul class="space-y-2">
+          <li><a href="/pricing" class="hover:text-brand">料金</a></li>
+          <li><a href="/privacy" class="hover:text-brand">プライバシーポリシー</a></li>
+          <li><a href="/#faq" class="hover:text-brand">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <form class="bg-surface rounded-xl p-4">
+          <label for="footer-email" class="block text-sm font-medium">最新情報をメールで受け取る</label>
+          <div class="mt-2 flex gap-2">
+            <input id="footer-email" type="email" class="w-full border border-slate-200 rounded-xl p-3 focus-ring" placeholder="you@example.com" />
+            <button class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brandDark">登録</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mx-auto max-w-wrap px-5 mt-8 text-xs text-muted">© <span id="year"></span> 志望理由書.com</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
